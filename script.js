@@ -54,12 +54,12 @@ document.addEventListener('DOMContentLoaded', function() {
     const typedTextSpan = document.querySelector(".typed-text");
     
     // 2. Define the words you want to type out
-    const textArray = ["Data Scientist", "Data Analyst"]; 
+    const textArray = ["Data Scientist", "Data Analyst","DevOps", "Database Administrator"]; 
     
     // 3. Set up the variables for the animation
-    const typingDelay = 200; // Speed of typing
-    const erasingDelay = 150; // Speed of deleting
-    const newTextDelay = 500; // Delay before starting to type a new word
+    const typingDelay = 100; // Speed of typing
+    const erasingDelay = 50; // Speed of deleting
+    const newTextDelay = 100; // Delay before starting to type a new word
     let textArrayIndex = 0;
     let charIndex = 0;
 
