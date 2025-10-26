@@ -494,7 +494,7 @@ body {
     height: 125px; /* The length of each line (half the container's height) */
     
     /* The color of the lines - a nice teal */
-    background-color: #64ffda; 
+    background-color: #2d4a3c; 
     
     /* This sets the rotation point to the center of the container */
     transform-origin: top center; 
